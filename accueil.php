@@ -13,9 +13,9 @@ $machines = getData();
         <tbody>
             <?php foreach ($machines as $machine) { ?>
                 <tr>
-                    <td><?= htmlspecialchars($machine['nom']) ?></td>
-                    <td><?= htmlspecialchars($machine['os']) ?></td>
-                    <td><?= htmlspecialchars($machine['cpu']) ?></td>
+                    <td><?= htmlspecialchars(trim($machine['nom'], "\"'")) ?></td>
+                    <td><?= htmlspecialchars(trim($machine['os'], "\"'")) ?></td>
+                    <td><?= htmlspecialchars(trim($machine['cpu'], "\"'")) ?></td>
                 </tr>
             <?php } ?>
         </tbody>
